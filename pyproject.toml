@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grid-game"
+version = "0.1.0"
+description = "The grid game: an environment to test and train language models, and its web page"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/redstone-solution-ou/grid-game"
+
+[tool.setuptools]
+packages = ["grid_game"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

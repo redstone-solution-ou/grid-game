@@ -1,0 +1,68 @@
+{
+ "title": "Grid game",
+ "model": "Claude Opus 5.6",
+ "effort": "low",
+ "score_name": "Levels solved (%)",
+ "item_name": "levels",
+ "panels": [
+  {
+   "name": "",
+   "levels": [
+    {
+     "level": "Super easy",
+     "score": 100.0,
+     "interval_95": [
+      86.3,
+      100.0
+     ],
+     "items": 25
+    },
+    {
+     "level": "Easy",
+     "score": 61.0,
+     "interval_95": [
+      50.7,
+      70.6
+     ],
+     "items": 100
+    },
+    {
+     "level": "Medium",
+     "score": 49.0,
+     "interval_95": [
+      38.9,
+      59.2
+     ],
+     "items": 100
+    },
+    {
+     "level": "Medium hard",
+     "score": 56.0,
+     "interval_95": [
+      41.3,
+      70.0
+     ],
+     "items": 50
+    },
+    {
+     "level": "Hard",
+     "score": 32.0,
+     "interval_95": [
+      19.5,
+      46.7
+     ],
+     "items": 50
+    },
+    {
+     "level": "Harder",
+     "score": 30.0,
+     "interval_95": [
+      17.9,
+      44.6
+     ],
+     "items": 50
+    }
+   ]
+  }
+ ]
+}
